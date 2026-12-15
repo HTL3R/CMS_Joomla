@@ -1,4 +1,6 @@
-# Joomla 5
+# Joomla 6
+
+Versions: Joomla 6.2.2 (PHP 8.5), MySQL 9.7.4 LTS, Adminer 6.3.2
 
     docker compose up -d
 
